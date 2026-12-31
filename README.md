@@ -1,6 +1,6 @@
-# Muse-Glimmer-1.5-30B-Uncensored — Google Colab 一键部署
+# Muse-Glimmer-1.5-30B-Unlock — Google Colab 一键部署
 
-使用 **Colab Secrets（零弹窗）+ GitHub Release 预编译 `llama-server` + HuggingFace `hf_transfer` + Cloudflare Named Tunnel + 空闲自动关机** 在 Google Colab（推荐 L4 GPU）上一键启动 `AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF`。
+使用 **Colab Secrets（零弹窗）+ GitHub Release 预编译 `llama-server` + HuggingFace `hf_transfer` + Cloudflare Named Tunnel + 空闲自动关机** 在 Google Colab（推荐 L4 GPU）上一键启动 `isichan-ai/Muse-Glimmer-1.5-30B-Unlock-GGUF`（64K 上下文，`-np 1`，`q8_0` KV 缓存）。
 
 ## 特点
 - **零弹窗启动**：无需挂载 Google Drive，所有密钥通过 Colab 左侧钥匙图标 **Secrets** 读取。
@@ -14,4 +14,4 @@
 - `MUSE_API_KEY`：OpenAI 兼容接口鉴权密钥（可选）
 
 ## 说明
-本仓库不包含任何模型权重或私密密钥，模型权重启动时直接从 HuggingFace `AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF` 拉取。
+本仓库不包含任何模型权重或私密密钥，模型权重启动时直接从 HuggingFace `isichan-ai/Muse-Glimmer-1.5-30B-Unlock-GGUF` 拉取。
